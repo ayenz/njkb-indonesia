@@ -7,9 +7,9 @@ Saat ini wilayah yang tersedia baru **DKI Jakarta**.
 <!-- auto:ringkasan -->
 | | |
 |---|---|
-| Snapshot | **2026-11** (diambil 25–26 November 2026) |
-| Jumlah baris | 56.441 |
-| Merek | 499 merek berisi data (dari 598 merek di daftar sumber) |
+| Snapshot | **2027-01** (diambil 25 November 2026 – 31 Desember 2026) |
+| Jumlah baris | 56.554 |
+| Merek | 500 merek berisi data (dari 600 merek di daftar sumber) |
 | Tahun | 1978–2026 |
 | Sumber | [samsat-pkb.jakarta.go.id/INFO_NJKB](https://samsat-pkb.jakarta.go.id/INFO_NJKB) |
 | Lisensi | [CC BY 4.0](LICENSE) |
@@ -57,19 +57,19 @@ Format file: UTF-8, pemisah koma, diurutkan berdasarkan `merek`, `jenis_kode`, `
 <!-- auto:jenis -->
 | Kode | Jenis | Baris |
 |---|---|---|
-| 10 | Sedan | 9.817 |
-| 20 | Jeep | 5.570 |
+| 10 | Sedan | 9.838 |
+| 20 | Jeep | 5.576 |
 | 31 | Bus | 856 |
-| 32 | Minibus | 10.869 |
-| 33 | Ambulance | 1.006 |
-| 34 | Micro Bus | 1.163 |
-| 41 | Pick Up | 3.032 |
-| 42 | Light Truck | 2.148 |
-| 43 | Truck | 8.808 |
+| 32 | Minibus | 10.910 |
+| 33 | Ambulance | 1.012 |
+| 34 | Micro Bus | 1.170 |
+| 41 | Pick Up | 3.037 |
+| 42 | Light Truck | 2.152 |
+| 43 | Truck | 8.817 |
 | 44 | Dobel Cabin | 52 |
 | 48 | Alat-alat Berat | 344 |
 | 60 | Kend. Roda Tiga | 420 |
-| 70 | Sepeda Motor | 12.356 |
+| 70 | Sepeda Motor | 12.370 |
 <!-- /auto:jenis -->
 
 ## Catatan kualitas data
